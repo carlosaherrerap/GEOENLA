@@ -3,8 +3,6 @@ node_modules/
 **/node_modules/
 
 # Environment Variables & Secrets
-.env
-.env.*
 !.env.example
 *.xlsx
 *.xls
@@ -48,7 +46,6 @@ ios/build/
 # Operating System & Editors
 .DS_Store
 Thumbs.db
-.vscode/*
 !.vscode/extensions.json
 .idea/
 *.swp
@@ -58,3 +55,7 @@ Thumbs.db
 .agents/
 .claude/
 .windsurf/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
